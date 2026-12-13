@@ -12,6 +12,28 @@
 
 Shelfmark files your books under bookshop headings, so a library of thousands is as easy to browse as a shop. It keeps your place across devices and reads aloud.
 
+### Your library
+
+- **Reads the common formats:** EPUB, MOBI, AZW3, PDF, TXT, RTF, FB2, CBZ and CBR.
+- **Sorted for you:** Books are shelved under bookshop categories automatically.
+- **Series and authors:** Series in order, with what comes next, and every author in one list.
+- **Google Drive folders:** Read books kept in the Drive folders you pick.
+
+### Reading
+
+- **Themes and fonts:** Themes, fonts and page-turn styles to suit you, set for each book if you like.
+- **Read aloud:** Your phone's voices read the book to you, with controls on the lock screen.
+- **Dictionary and search:** An optional offline English dictionary, fast full-text search and searchable chapters.
+- **Notes and highlights:** Every highlight, note and bookmark in one place.
+- **Reading stats:** Time read, books finished, your run of days and a daily goal.
+
+### Across devices
+
+- **Sync:** Your place, bookmarks, highlights and notes, through your own Google Drive.
+- **Backups and offline mode:** Password-protected backups, and an optional mode that keeps Shelfmark off the internet completely.
+- **Duplicates:** Find the same book stored twice.
+- **New-version notice:** Shelfmark tells you when a newer version is out.
+
 ## Download the Shelfmark APK
 
 - **Official download:** [torusapps.com/shelfmark](https://torusapps.com/shelfmark/), with the app's screens, release notes and privacy X-ray.
